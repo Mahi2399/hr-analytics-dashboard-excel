@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="images/banner.svg" alt="banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-0b1030?style=for-the-badge&logo=microsoftexcel&logoColor=00f0ff" />
+  <img src="https://img.shields.io/badge/PivotTables-0b1030?style=for-the-badge&logo=microsoftexcel&logoColor=7b61ff" />
+  <img src="https://img.shields.io/badge/Dashboard-0b1030?style=for-the-badge&logo=databricks&logoColor=ff2bd6" />
+</p>
+
 # HR Analytics Dashboard (Excel)
 
 An interactive HR dashboard built in Microsoft Excel from a dataset of **1,470 employee records**. It answers ten workforce questions about headcount, salary cost, education, job satisfaction, work-life balance, hiring trends and pay by tenure. The workbook also includes four Excel challenges on logical formulas, lookups, conditional aggregation and PivotTables, one of which uses a **14,000-row FMCG sales dataset**.
